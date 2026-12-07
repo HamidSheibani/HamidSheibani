@@ -7,7 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fhamidsheibani-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamidsheibani)
 [![Email](https://img.shields.io/badge/Email-hamidsheibani.official%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:hamidsheibani.official@gmail.com)
 
-I am a **Senior Embedded Systems & Hardware Engineer** with **7+ years of experience** delivering connected IoT, automotive telemetry, and industrial electronics end-to-end—from **up to 6-layer high-density PCB design** in Altium Designer and KiCad through real-time firmware in **Embedded C/C++**, **FreeRTOS**, and **Zephyr RTOS**.
+I am a **Senior Embedded Systems & Hardware Engineer** with **7+ years of experience** delivering connected IoT, automotive telemetry, and industrial electronics end-to-end—from **high-density multi-layer PCB design** in Altium Designer and KiCad through real-time firmware in **Embedded C/C++**, **FreeRTOS**, and **Zephyr RTOS**.
 
 ---
 
@@ -38,7 +38,7 @@ I am a **Senior Embedded Systems & Hardware Engineer** with **7+ years of experi
         <img src="https://hamidsheibani.github.io/assets/images/projects/iot-edge-hub-terminal.jpg" alt="Next-Gen IoT Edge Hub Terminal PCB" width="340" />
       </a>
       <br />
-      <strong><a href="https://hamidsheibani.github.io/projects/2023-02-iot-edge-hub-terminal/">Next-Gen IoT Edge Hub (Up to 6-Layer PCB)</a></strong>
+      <strong><a href="https://hamidsheibani.github.io/projects/2023-02-iot-edge-hub-terminal/">Next-Gen IoT Edge Hub (Multi-Layer PCB)</a></strong>
       <br />
       <sub>Seeed Studio · SAMD51, XIAO ESP32-S3 CAM, u-blox SAM-M10Q, VL53L4 ToF</sub>
     </td>
@@ -75,7 +75,7 @@ I am a **Senior Embedded Systems & Hardware Engineer** with **7+ years of experi
 | :--- | :--- |
 | **Languages & Workflow** | Embedded C, C++, Python, Assembly, MATLAB, Git, CMake |
 | **MCUs, RTOS & SDKs** | STM32 (STM32CubeIDE), Nordic nRF52840 (nRF Connect SDK), ESP32-S3/C3 (ESP-IDF), SAMD51, AVR, FreeRTOS, Zephyr RTOS, Custom FOTA Bootloaders |
-| **Hardware & Power** | Altium Designer (up to 6-layer high-density PCBs), KiCad, LTspice, Smart BMS, LTC4020 Chargers, SMPS/LDOs, PDB, 20W X-Band RF PA, Analog Signal Conditioning |
+| **Hardware & Power** | Altium Designer (high-density multi-layer PCBs), KiCad, LTspice, Smart BMS, LTC4020 Chargers, SMPS/LDOs, PDB, 20W X-Band RF PA, Analog Signal Conditioning |
 | **Protocols & Wireless** | CAN, BLE 5.0, ESP-MESH, Wi-Fi, GNSS/GPS (SAM-M10Q, L86), RFID, GSM, RS485, Modbus, Ethernet (LAN9500AI, ENC28J60), USB, SPI, I2C, UART |
 | **Lab & Compliance** | Oscilloscope, Logic Analyzer, Vector Network Analyzer (VNA), EMC/EMI Testing |
 
